@@ -6,14 +6,15 @@ TH = {
 }
 ROWS = [
  ('Subject','Taksh Sehrawat'), ('Role','Full-Stack Developer, backend first'),
- ('Status','Building GrowNova OS + BloomDesk'), ('Focus','SaaS for Indian MSMEs, local AI tools'),
+ ('Status','Backend intern @ GrowNova, shipping BloomDesk'), ('Focus','SaaS for Indian MSMEs, local AI tools'),
+ ('Education','B.Tech CSE (AI/ML), IILM University, 2028'),
  ('ToolChain','VS Code, Git, Fedora, Vercel'), None,
  ('Core.Lang','TypeScript, JavaScript, Python'), ('Core.Frontend','Next.js, React, Tailwind, Three.js'),
  ('Core.Backend','NestJS, Node.js, Python'), ('Core.Database','PostgreSQL, Prisma, Supabase, Redis'),
  ('Core.Realtime','Socket.IO, BullMQ'), ('Core.AI','Ollama, Whisper, MediaPipe, LLM APIs'), 'Contact',
  ('Grid.GitHub','@Taksh254'), ('Grid.Portfolio','portfolio-two-peach-30.vercel.app'),
 ]
-H = 570  # card height; grow it if you add rows
+H = 593  # card height; grow it if you add rows
 CW = 7.8  # approx width of one 13px monospace char
 
 def hero(t):

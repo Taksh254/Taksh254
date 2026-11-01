@@ -1,6 +1,6 @@
 [
-  {"name": "GrowNova OS", "repo": "kaniskoChakraborty/Grownova-0.1", "logo": "", "description": "AI business OS for MSMEs. I own the backend.", "tags": ["NestJS", "PostgreSQL", "Redis"]},
-  {"name": "BloomDesk", "repo": "Taksh254/BloomDesk", "logo": "", "description": "Preschool app: children, classes, attendance", "tags": ["Next.js", "Supabase", "TypeScript"]},
+  {"name": "GrowNova OS", "repo": "kaniskoChakraborty/Grownova-0.1", "logo": "", "description": "Business OS for MSMEs. Backend intern, I build the API.", "tags": ["NestJS", "PostgreSQL", "Redis"]},
+  {"name": "BloomDesk", "repo": "Taksh254/BloomDesk", "logo": "", "description": "Offline-first app for play schools, live", "tags": ["Next.js", "Capacitor", "Prisma"]},
   {"name": "FINOVA", "repo": "Taksh254/Finova-", "logo": "", "description": "Payout reconciliation that never guesses", "tags": ["Next.js", "Prisma", "Postgres"]},
   {"name": "Viral Shorts Clipper", "repo": "Taksh254/Clipper-", "logo": "", "description": "YouTube link in, captioned Shorts out", "tags": ["Python", "Ollama", "FFmpeg"]},
   {"name": "Study Buddy", "repo": "Taksh254/Study_Buddy", "logo": "", "description": "Offline study library with a local AI tutor", "tags": ["Python", "Ollama", "RAG"]},

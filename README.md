@@ -70,8 +70,8 @@
 
 <div align="center">
 <sub>Live demos:
-<a href="https://bloom-desk-kappa.vercel.app">BloomDesk</a> ·
-<a href="https://finova-psi-two.vercel.app">FINOVA</a> ·
+<a href="https://bloom-desk-fl6l.vercel.app">BloomDesk</a> ·
+<a href="https://finova-vert-alpha.vercel.app">FINOVA</a> ·
 <a href="https://oryn-puce.vercel.app">Oryn</a> ·
 <a href="https://school-web-ebon.vercel.app/">Tiny Mind Play School</a> ·
 <a href="https://edith-ai-pied.vercel.app">EDITH AI</a>
