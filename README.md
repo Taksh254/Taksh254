@@ -58,8 +58,20 @@
   <img src="https://img.shields.io/badge/GitHub-0A101F?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=0A101F" alt="GitHub" />
 </a>
 &nbsp;&nbsp;
-<a href="https://portfolio-two-peach-30.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=F8FAFC&labelColor=0A101F" alt="Portfolio" />
+<a href="https://www.tsehrawat.in">
+  <img src="https://img.shields.io/badge/tsehrawat.in-0A101F?style=for-the-badge&logo=vercel&logoColor=F8FAFC&labelColor=0A101F" alt="Portfolio" />
+</a>
+&nbsp;&nbsp;
+<a href="https://x.com/TSehrawat49611">
+  <img src="https://img.shields.io/badge/X-0A101F?style=for-the-badge&logo=x&logoColor=F8FAFC&labelColor=0A101F" alt="X" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:takshsehrwat08@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
+</a>
+&nbsp;&nbsp;
+<a href="https://drive.google.com/file/d/1PcdM8ZBmhitoYF5eTo-EAGYa6Ainu0AE/view">
+  <img src="https://img.shields.io/badge/Resume-0A101F?style=for-the-badge&logo=googledrive&logoColor=22D3EE&labelColor=0A101F" alt="Resume" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/kaniskoChakraborty/Grownova-0.1/tree/Taksh">
@@ -71,6 +83,8 @@
 <div align="center">
 <sub>Live demos:
 <a href="https://bloom-desk-fl6l.vercel.app">BloomDesk</a> ·
+<a href="https://lander-league-3d.vercel.app/">Lander League 3D</a> ·
+<a href="https://paperlens-s0om.onrender.com/">PaperLens</a> ·
 <a href="https://finova-vert-alpha.vercel.app">FINOVA</a> ·
 <a href="https://oryn-puce.vercel.app">Oryn</a> ·
 <a href="https://school-web-ebon.vercel.app/">Tiny Mind Play School</a> ·

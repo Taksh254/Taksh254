@@ -5,21 +5,23 @@ TH = {
  'light': dict(bg='#F8FAFC', panel='#FFFFFF', bar='#F1F5F9', line='rgba(15,23,42,0.10)', muted='#94A3B8', label='#0891B2', text='#0F172A', sub='#475569', dot='#CBD5E1', a1='#7C3AED', a2='#0891B2', a3='#059669', pill='#7C3AED', pilltext='#FFFFFF', chip='#EDE9FE', chipline='#A78BFA', chiptext='#5B21B6'),
 }
 ROWS = [
- ('Subject','Taksh Sehrawat'), ('Role','Full-Stack Developer, backend first'),
- ('Status','Backend intern @ GrowNova, shipping BloomDesk'), ('Focus','SaaS for Indian MSMEs, local AI tools'),
+ ('Subject','Taksh Sehrawat'), ('Role','Full-Stack Developer'),
+ ('Status','Open to frontend, full-stack and AI internships'), ('Focus','Web apps end to end, AI that runs locally'),
  ('Education','B.Tech CSE (AI/ML), IILM University, 2028'),
+ ('Experience','Backend Intern @ GrowNova, Sep to Nov 2026'), ('Highlight','Finalist, HackBMU 8.0'),
  ('ToolChain','VS Code, Git, Fedora, Vercel'), None,
  ('Core.Lang','TypeScript, JavaScript, Python'), ('Core.Frontend','Next.js, React, Tailwind, Three.js'),
- ('Core.Backend','NestJS, Node.js, Python'), ('Core.Database','PostgreSQL, Prisma, Supabase, Redis'),
- ('Core.Realtime','Socket.IO, BullMQ'), ('Core.AI','Ollama, Whisper, MediaPipe, LLM APIs'), 'Contact',
- ('Grid.GitHub','@Taksh254'), ('Grid.Portfolio','portfolio-two-peach-30.vercel.app'),
+ ('Core.Backend','NestJS, Node.js, Swagger'), ('Core.Database','PostgreSQL, Prisma, Supabase, Redis'),
+ ('Core.Realtime','Socket.IO, BullMQ'), ('Core.AI','Ollama, Hugging Face, RL, MediaPipe'), 'Contact',
+ ('Grid.Portfolio','tsehrawat.in'), ('Grid.GitHub','@Taksh254'), ('Grid.X','@TSehrawat49611'),
+ ('Grid.Email','takshsehrwat08@gmail.com'),
 ]
-H = 593  # card height; grow it if you add rows
+H = 685  # card height; grow it if you add rows
 CW = 7.8  # approx width of one 13px monospace char
 
 def hero(t):
     c = TH[t]; o = []
-    o.append(f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="{H}" viewBox="0 0 1180 {H}" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Taksh Sehrawat, backend developer">
+    o.append(f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="{H}" viewBox="0 0 1180 {H}" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Taksh Sehrawat, full-stack developer">
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{c['a1']}"><animate attributeName="stop-color" values="{c['a1']};{c['a2']};{c['a3']};{c['a1']}" dur="10s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="{c['a3']}"><animate attributeName="stop-color" values="{c['a3']};{c['a1']};{c['a2']};{c['a3']}" dur="10s" repeatCount="indefinite"/></stop></linearGradient>
 <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="{c['a1']}"/></pattern>

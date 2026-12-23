@@ -1,6 +1,7 @@
 [
-  {"name": "GrowNova OS", "repo": "kaniskoChakraborty/Grownova-0.1", "logo": "", "description": "Business OS for MSMEs. Backend intern, I build the API.", "tags": ["NestJS", "PostgreSQL", "Redis"]},
+  {"name": "GrowNova OS", "repo": "kaniskoChakraborty/Grownova-0.1", "logo": "", "description": "Business OS for MSMEs. I built API access rules as a backend intern.", "tags": ["NestJS", "PostgreSQL", "Redis"]},
   {"name": "BloomDesk", "repo": "Taksh254/BloomDesk", "logo": "", "description": "Offline-first app for play schools, live", "tags": ["Next.js", "Capacitor", "Prisma"]},
+  {"name": "Lander League 3D", "repo": "Taksh254/lander-league-3d", "logo": "", "description": "An AI that taught itself to land a rocket, now a daily game", "tags": ["Three.js", "RL", "NestJS"]},
   {"name": "FINOVA", "repo": "Taksh254/Finova-", "logo": "", "description": "Payout reconciliation that never guesses", "tags": ["Next.js", "Prisma", "Postgres"]},
   {"name": "Viral Shorts Clipper", "repo": "Taksh254/Clipper-", "logo": "", "description": "YouTube link in, captioned Shorts out", "tags": ["Python", "Ollama", "FFmpeg"]},
   {"name": "Study Buddy", "repo": "Taksh254/Study_Buddy", "logo": "", "description": "Offline study library with a local AI tutor", "tags": ["Python", "Ollama", "RAG"]},
@@ -8,5 +9,7 @@
   {"name": "Tiny Mind Play School", "repo": "Taksh254/School-web", "logo": "", "description": "Preschool website on Next.js and Supabase", "tags": ["Next.js", "Supabase", "Tailwind"]},
   {"name": "EDITH AI", "repo": "Taksh254/Edith-ai", "logo": "", "description": "Voice assistant on a local Ollama brain", "tags": ["Python", "Ollama", "Voice"]},
   {"name": "Dr. Strange", "repo": "Taksh254/Dr.-Strange", "logo": "", "description": "Cast portals with hand gestures", "tags": ["Next.js", "MediaPipe", "Canvas"]},
-  {"name": "Bob", "repo": "Taksh254/Bob_Desk_Companion", "logo": "", "description": "3D desk companion robot with a live backend", "tags": ["React", "Three.js", "Python"]}
+  {"name": "Bob", "repo": "Taksh254/Bob_Desk_Companion", "logo": "", "description": "3D desk companion robot with a live backend", "tags": ["React", "Three.js", "Python"]},
+  {"name": "PaperLens", "repo": "mahakarora2424-cell/PaperLens", "logo": "", "description": "Research papers turned into simple breakdowns", "tags": ["Python", "LLM", "Team"]},
+  {"name": "Bharat HF Locator", "repo": "Devansh5150/webdev", "logo": "", "description": "Finds HF transmitters over India from one station", "tags": ["React", "Maps", "Team"]}
 ]
